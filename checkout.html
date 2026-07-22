@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - FreshMart</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body data-page="checkout">
+
+<!-- Header -->
+<header>
+
+    <div class="logo">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <h2>FreshMart</h2>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#categories">Categories</a></li>
+            <li><a href="category.html?cat=all">Products</a></li>
+            <li><a href="index.html#offers">Offers</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="icons">
+        <i class="fa-solid fa-magnifying-glass" title="Search"></i>
+        <i class="fa-solid fa-heart" title="Wishlist"></i>
+        <a href="cart.html" title="Cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-badge">0</span>
+        </a>
+        <i class="fa-solid fa-user" title="Account"></i>
+        <button class="menu-toggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+
+</header>
+
+<div class="search-box standalone">
+    <input type="text" placeholder="Search for fruits, milk, bread...">
+    <button><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+</div>
+
+<section class="page-banner">
+    <h1>Checkout</h1>
+    <p class="breadcrumb-nav"><a href="index.html">Home</a> / <a href="cart.html">Cart</a> / Checkout</p>
+</section>
+
+<section class="checkout-section">
+
+    <div class="checkout-main">
+        <div class="checkout-layout">
+
+            <div class="checkout-form-card">
+                <h3>Delivery Details</h3>
+
+                <form class="checkout-form">
+
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" placeholder="Your full name" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="you@example.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Address</label>
+                        <textarea id="address" rows="3" placeholder="House no, street, area" required></textarea>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="city">City</label>
+                            <input type="text" id="city" placeholder="City" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="pincode">Pincode</label>
+                            <input type="text" id="pincode" placeholder="6-digit pincode" pattern="[0-9]{6}" required>
+                        </div>
+                    </div>
+
+                    <h3 style="margin-top:30px;">Payment Method</h3>
+
+                    <div class="payment-options">
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="cod" checked>
+                            Cash on Delivery
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="upi">
+                            UPI (GPay / PhonePe / Paytm)
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="card">
+                            Credit / Debit Card
+                        </label>
+                    </div>
+
+                    <div class="card-fields">
+                        <div class="form-group full">
+                            <label for="cardnumber">Card Number</label>
+                            <input type="text" id="cardnumber" placeholder="1234 5678 9012 3456">
+                        </div>
+                        <div class="form-group">
+                            <label for="expiry">Expiry</label>
+                            <input type="text" id="expiry" placeholder="MM/YY">
+                        </div>
+                        <div class="form-group">
+                            <label for="cvv">CVV</label>
+                            <input type="text" id="cvv" placeholder="123">
+                        </div>
+                    </div>
+
+                    <button type="submit" class="place-order-btn">Place Order</button>
+
+                </form>
+            </div>
+
+            <div class="checkout-summary">
+                <h3>Order Summary</h3>
+                <div class="checkout-items"></div>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span class="subtotal-value">₹0</span>
+                </div>
+                <div class="summary-row">
+                    <span>Delivery</span>
+                    <span class="delivery-value">₹0</span>
+                </div>
+                <div class="summary-row total-row">
+                    <span>Total</span>
+                    <span class="total-value">₹0</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="order-success">
+        <i class="fa-solid fa-circle-check"></i>
+        <h2>Order Placed Successfully!</h2>
+        <p>Thank you, <span class="order-name"></span>. Your order <span class="order-id"></span> has been confirmed.</p>
+        <p>Order total: <span class="order-total"></span> — you'll receive it within 24-48 hours.</p>
+        <a href="index.html">Back to Home</a>
+    </div>
+
+</section>
+
+<!-- Footer -->
+<footer id="contact">
+
+<div class="footer-container">
+
+<div>
+<h2>FreshMart</h2>
+<p>Your trusted online grocery shopping store.</p>
+</div>
+
+<div>
+<h3>Quick Links</h3>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="category.html?cat=all">Products</a></li>
+<li><a href="cart.html">Cart</a></li>
+<li><a href="#">Login</a></li>
+</ul>
+</div>
+
+<div>
+<h3>Contact</h3>
+<p>Email: freshmart@gmail.com</p>
+<p>Phone: +91 9876543210</p>
+</div>
+
+</div>
+
+<p class="copyright">© 2026 FreshMart. All Rights Reserved.</p>
+
+</footer>
+
+<script src="products-data.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>

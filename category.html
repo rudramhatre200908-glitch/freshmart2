@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - FreshMart</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body data-page="category">
+
+<!-- Header -->
+<header>
+
+    <div class="logo">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <h2>FreshMart</h2>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#categories">Categories</a></li>
+            <li><a href="category.html?cat=all">Products</a></li>
+            <li><a href="index.html#offers">Offers</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="icons">
+        <i class="fa-solid fa-magnifying-glass" title="Search"></i>
+        <i class="fa-solid fa-heart" title="Wishlist"></i>
+        <a href="cart.html" title="Cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-badge">0</span>
+        </a>
+        <i class="fa-solid fa-user" title="Account"></i>
+        <button class="menu-toggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+
+</header>
+
+<!-- Page banner -->
+<section class="page-banner">
+    <h1>Our Products</h1>
+    <p class="breadcrumb-nav"><a href="index.html">Home</a> / Products</p>
+    <div class="search-box static">
+        <input type="text" placeholder="Search for fruits, milk, bread...">
+        <button><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+    </div>
+</section>
+
+<!-- Category listing -->
+<section class="category-page-section">
+
+    <div class="category-tabs"></div>
+
+    <div class="category-page-header">
+        <h2 class="category-title">All Products</h2>
+        <span class="result-count"></span>
+    </div>
+
+    <div class="product-container">
+        <!-- Filled dynamically by app.js -->
+    </div>
+
+</section>
+
+<!-- Footer -->
+<footer id="contact">
+
+<div class="footer-container">
+
+<div>
+<h2>FreshMart</h2>
+<p>Your trusted online grocery shopping store.</p>
+</div>
+
+<div>
+<h3>Quick Links</h3>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="category.html?cat=all">Products</a></li>
+<li><a href="cart.html">Cart</a></li>
+<li><a href="#">Login</a></li>
+</ul>
+</div>
+
+<div>
+<h3>Contact</h3>
+<p>Email: freshmart@gmail.com</p>
+<p>Phone: +91 9876543210</p>
+</div>
+
+</div>
+
+<p class="copyright">© 2026 FreshMart. All Rights Reserved.</p>
+
+</footer>
+
+<script src="products-data.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
